@@ -1,5 +1,11 @@
 # Button Color Changer
 
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JavaScript">
+  <img src="https://img.shields.io/badge/HTML-CSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML + CSS">
+  <img src="https://img.shields.io/badge/Dependencies-zero-success?style=flat-square" alt="Zero dependencies">
+</p>
+
 An interactive web toy built with vanilla JavaScript. A giant button changes to a random color on every click, with automatic contrast-aware text coloring. Includes rapid-fire "spam" mode, continuous color cycling, and dark mode.
 
 ![Button Color Changer](docs/screenshots/demo.png)
