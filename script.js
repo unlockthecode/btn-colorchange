@@ -35,11 +35,11 @@ buttonLoop.addEventListener('click', function(){
         loopInterval = null; // Reset the interval variable
         buttonLoop.textContent = "🔁"; // change icon back to loop 
     } else {
-        // Start a new interval to change colors every 500ms
+        // Start a new interval to change colors every 250ms
         loopInterval = setInterval(function() {
             button.style.backgroundColor = randomColor();
             button.style.color = randomTextColor();
-        }, 250); // 500 ms? 
+        }, 250);
         buttonLoop.textContent = "🛑"; // change icon to stop 
     }
 });
@@ -73,17 +73,17 @@ function dynamicTextColor(){
 }
 
 function randomTextColor(){
-    if (dynamicTextColor() == "light"){
+    if (dynamicTextColor() === "light"){
         // Generate dark random color (extreme range to ensure darkness)
-        let darkR = randomNumber255() * 0.3;
-        let darkG = randomNumber255() * 0.3;
-        let darkB = randomNumber255() * 0.3;
+        let darkR = Math.round(randomNumber255() * 0.3);
+        let darkG = Math.round(randomNumber255() * 0.3);
+        let darkB = Math.round(randomNumber255() * 0.3);
         return `rgb(${darkR}, ${darkG}, ${darkB})`;
     }else{
         // Generate light random color (extreme range to ensure lightness)
-        let lightR = 175 + randomNumber255() * 0.3;
-        let lightG = 175 + randomNumber255() * 0.3;
-        let lightB = 175 + randomNumber255() * 0.3;
+        let lightR = Math.round(175 + randomNumber255() * 0.3);
+        let lightG = Math.round(175 + randomNumber255() * 0.3);
+        let lightB = Math.round(175 + randomNumber255() * 0.3);
         return `rgb(${lightR}, ${lightG}, ${lightB})`;
     }
 }
